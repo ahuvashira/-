@@ -1,0 +1,65 @@
+<!doctype html>
+<html lang="he" dir="rtl">
+  <head>
+    <meta charset="UTF-8" />
+    <meta name="viewport" content="width=device-width, initial-scale=1, viewport-fit=cover" />
+    <meta name="theme-color" content="#ff76a9" />
+    <meta name="description" content="דסי ישנה בזמן — מעקב חמוד ללילות מוצלחים" />
+    <title>דסי ישנה בזמן</title>
+    <link rel="manifest" href="manifest.json" />
+    <link rel="icon" href="icon.svg" type="image/svg+xml" />
+    <link rel="stylesheet" href="styles.css" />
+  </head>
+  <body>
+    <main class="app-shell">
+      <header class="topbar">
+        <div class="brand"><span class="brand-moon">☾</span><span>דסי ישנה בזמן</span></div>
+        <button id="installButton" class="install-button" hidden>התקנת האפליקציה</button>
+      </header>
+
+      <section class="hero-card">
+        <div class="daisy-wrap" aria-hidden="true">
+          <div class="daisy-face"><span class="eye">•</span><span class="eye">•</span><span class="smile"></span></div>
+        </div>
+        <p class="eyebrow">המטרה של היום</p>
+        <h1>הלכתי לישון בזמן</h1>
+        <div class="goal-time"><span class="clock">◷</span><strong>23:30</strong></div>
+        <button id="sleepButton" class="sleep-button"><span id="sleepButtonIcon">♡</span><span id="sleepButtonText">ישנתי בזמן</span></button>
+        <p id="statusText" class="status-text" aria-live="polite"></p>
+      </section>
+
+      <section class="stats-grid" aria-label="סטטיסטיקה">
+        <article class="stat-card hearts-card">
+          <span class="stat-icon">💗</span>
+          <div><strong id="heartsCount">0</strong><span>לבבות</span></div>
+        </article>
+        <article class="stat-card streak-card">
+          <span class="stat-icon">🔥</span>
+          <div><strong id="streakCount">0</strong><span>ימי רצף</span></div>
+        </article>
+      </section>
+
+      <section class="week-card">
+        <div class="section-heading"><h2>השבוע שלי</h2><span id="weekRange"></span></div>
+        <div id="weekGrid" class="week-grid"></div>
+      </section>
+
+      <section class="tip-card">
+        <span class="tip-icon">🌙</span>
+        <p id="tipText">מוכנה ללילה רגוע?</p>
+        <button id="reminderButton" class="reminder-button">הפעל תזכורת</button>
+      </section>
+    </main>
+
+    <dialog id="resetDialog">
+      <form method="dialog">
+        <h2>לאפס את ההתקדמות?</h2>
+        <p>כל הלבבות והימים יימחקו מהמכשיר הזה.</p>
+        <div class="dialog-actions"><button value="cancel">ביטול</button><button id="confirmReset" value="confirm" class="danger">איפוס</button></div>
+      </form>
+    </dialog>
+
+    <button id="resetButton" class="reset-button" title="איפוס התקדמות">•••</button>
+    <script src="app.js" defer></script>
+  </body>
+</html>

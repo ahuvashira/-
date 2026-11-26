@@ -1,0 +1,15 @@
+{
+  "name": "דסי ישנה בזמן",
+  "short_name": "דסי ישנה",
+  "description": "מעקב לבבות ורצף ללילה שינה בזמן",
+  "lang": "he",
+  "dir": "rtl",
+  "start_url": "./",
+  "scope": "./",
+  "display": "standalone",
+  "background_color": "#fff7fb",
+  "theme_color": "#ff76a9",
+  "icons": [
+    { "src": "icon.svg", "sizes": "any", "type": "image/svg+xml", "purpose": "any maskable" }
+  ]
+}
